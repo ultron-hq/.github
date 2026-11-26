@@ -12,6 +12,8 @@ Claude Code, Codex and other coding agents can read and write files, but they ca
 agent see your screen, move the mouse, click, scroll and type, so you can hand it anything that
 needs a person at the computer.
 
+Once Hands ships in the Rust app ([wave 4](https://github.com/ultron-hq/ultron/blob/main/ROADMAP.md)), adding it is one line:
+
 ```sh
 claude mcp add ultron-hands -- ultron-hands     # Claude Code
 codex mcp add ultron-hands -- ultron-hands      # Codex
