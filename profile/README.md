@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.svg" width="96" height="96" alt="Ultron"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ultron-hq/ultron/main/assets/logo.svg" width="96" height="96" alt="Ultron"></p>
 
 <h2 align="center">Let any AI agent use your PC like a human</h2>
 
