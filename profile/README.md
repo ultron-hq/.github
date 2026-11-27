@@ -5,7 +5,7 @@
 <p align="center"><b>OpenHUD</b> lets Claude Code, Codex, Cursor or any MCP agent see your screen, move the mouse and type,<br>
 so it can do anything that needs a person at the computer, or teach you how while you click.</p>
 
-<p align="center"><a href="https://openhud.vercel.app">Website</a> · <a href="https://openhud.vercel.app/docs">Docs</a> · <a href="https://github.com/ultron-hq/openhud">GitHub</a> · <a href="https://github.com/ultron-hq/openhud/releases/latest">Download</a></p>
+<p align="center"><a href="https://openhud.vercel.app">Website</a> · <a href="https://openhud.vercel.app/docs">Docs</a> · <a href="https://github.com/ultron-hq/openhud">GitHub</a> · <a href="https://github.com/ultron-hq/openhud/releases/latest">Download</a> · <a href="https://discord.gg/32uFQ8PUQB">Discord</a></p>
 
 ### Install
 
