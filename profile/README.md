@@ -27,4 +27,4 @@ Setup connects Claude Code, Codex, Cursor, VS Code, Windsurf, Claude Desktop and
 
 You always see it working (an orange frame and a tag by the pointer), and `openhud stop` halts it at once.
 
-Free for personal and noncommercial use (PolyForm Noncommercial), written in Rust. [Contributions welcome](https://github.com/ultron-hq/openhud/blob/main/CONTRIBUTING.md).
+Fair source (FSL-1.1-ALv2): free to use at home and at work, Apache-2.0 after two years. Written in Rust. [Contributions welcome](https://github.com/ultron-hq/openhud/blob/main/CONTRIBUTING.md).
